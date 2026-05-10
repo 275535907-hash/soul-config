@@ -1,0 +1,7 @@
+{
+  "version": "2.1.0",
+  "backendUrl": "https://neighborhood-extensions-professionals-structured.trycloudflare.com",
+  "updatedAt": "2026-05-10T01:30:00+08:00",
+  "minVersion": "2.0.0",
+  "note": "SOUL APK 引导配置。隧道 URL 变更时更新 backendUrl，所有已安装 APK 自动获取新地址。此文件托管在 GitHub Pages，URL 永久不变。"
+}
